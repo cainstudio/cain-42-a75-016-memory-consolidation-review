@@ -1,0 +1,62 @@
+{
+ "sku": "CAIN-A75-016",
+ "product": "Memory Consolidation Review",
+ "status": "DELIVERABLE",
+ "evidence_class": "LIBRARY",
+ "parent_bundle": "agentic-75-products-2026-11-12",
+ "parent_bundle_seal": null,
+ "parent_bundle_note": "The Agentic-75 bundle predates the current OMEGA seal scheme and is not in the public seal index; the evidence here is the signed sample, not a sealed corpus bundle.",
+ "sample_verifier": {
+  "exit": 0,
+  "out": "VERDICT: VERIFIED (CAIN-A75-016, 1 record(s), verdicts ['SOUND'])\n",
+  "argv": [
+   "verify_offline.py",
+   "run.json",
+   "--pinned-key",
+   "<public_key.txt>"
+  ]
+ },
+ "files": [
+  {
+   "file": "sample/findings.json",
+   "sha256": "a6620135e916dc1a440e967d0d3525e03b137ad8a0b8c4eea823d5c2dfd94bd7",
+   "bytes": 11423
+  },
+  {
+   "file": "sample/manifest.json",
+   "sha256": "37abe2b4272681ec56f3538e6181d4256261dce4d285b30c6083d401bab3d4ad",
+   "bytes": 756
+  },
+  {
+   "file": "sample/report.md",
+   "sha256": "565b075ef9db023db9b3cd1adfb7998c69757748099c9037bf62b622073a314a",
+   "bytes": 2095
+  },
+  {
+   "file": "sample/signed-sample/manifest.json",
+   "sha256": "912a0a48723f70f0803025be93ca4f5381e178c8971e51a6cd8c0b8a01a5d458",
+   "bytes": 561
+  },
+  {
+   "file": "sample/signed-sample/public_key.txt",
+   "sha256": "7d89dbd7705895f8b2867b667efccf31f748075335ecd68ae6507c22d947067f",
+   "bytes": 45
+  },
+  {
+   "file": "sample/signed-sample/report.md",
+   "sha256": "51a8c50d3b33f4287529d93af691259607c0563f81f07b340e3535b8e1c11d9b",
+   "bytes": 977
+  },
+  {
+   "file": "sample/signed-sample/run.json",
+   "sha256": "e28324d26d360fa7222a96f747176a9f9a1a1f8d84cde17431f792d1ef9e0c7b",
+   "bytes": 7340
+  },
+  {
+   "file": "sample/signed-sample/verify_offline.py",
+   "sha256": "a24aa652deff2198c17fd74fb7201e6e9b8c9d4e2f8c51712b005e63012bf7a4",
+   "bytes": 11518
+  }
+ ],
+ "verify_command": "cd sample/signed-sample && python3 -I verify_offline.py run.json --pinned-key $(cat public_key.txt)"
+}

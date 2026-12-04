@@ -1,0 +1,11 @@
+{
+  "files": {
+    "public_key.txt": "7d89dbd7705895f8b2867b667efccf31f748075335ecd68ae6507c22d947067f",
+    "report.md": "51a8c50d3b33f4287529d93af691259607c0563f81f07b340e3535b8e1c11d9b",
+    "run.json": "e28324d26d360fa7222a96f747176a9f9a1a1f8d84cde17431f792d1ef9e0c7b",
+    "verify_offline.py": "a24aa652deff2198c17fd74fb7201e6e9b8c9d4e2f8c51712b005e63012bf7a4"
+  },
+  "schema": "cain42.a75.memoryconsolidation.bundle.v1",
+  "sku": "CAIN-A75-016",
+  "verify": "python3 verify_offline.py run.json --pinned-key 39bdENeAPWBfybe2LYmTvhOTBsoCWk0N2p+OGMmJt4Q="
+}

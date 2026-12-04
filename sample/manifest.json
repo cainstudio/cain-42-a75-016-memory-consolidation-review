@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 11423,
+      "sha256": "a6620135e916dc1a440e967d0d3525e03b137ad8a0b8c4eea823d5c2dfd94bd7"
+    },
+    "report.md": {
+      "bytes": 2095,
+      "sha256": "565b075ef9db023db9b3cd1adfb7998c69757748099c9037bf62b622073a314a"
+    }
+  },
+  "created_at": "2026-11-13T03:32:38Z",
+  "engine": "memory_consolidation",
+  "engine_module": "cain_a75_engines/memoryconsolidation/engine.py",
+  "name": "Memory Consolidation Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-016",
+  "status": "DELIVERABLE"
+}
